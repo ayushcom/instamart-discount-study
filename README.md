@@ -20,14 +20,14 @@ I tagged the reviews myself and then compared my tags with Claude's. We agreed o
 
 ## What I found
 
-![If discounts stopped](charts/if_discounts_stopped.svg)
+![If discounts stopped](if_discounts_stopped.svg)
 
 - Only 5 of 36 users said they would order about the same. 21 said they would move most orders to another app.
 - I expected people who want fast delivery to stay. Only 1 of 18 said so.
 - 5 of the 6 people I interviewed clearly described ordering without an offer, mostly because they needed something soon.
 - Price was the top review theme (27%).
 
-![Review themes](charts/review_themes.svg)
+![Review themes](review_themes.svg)
 
 ## My suggestion
 
@@ -51,8 +51,8 @@ Don't stop discounts suddenly. First test free delivery in place of some discoun
 | `Instamart_Discount_Study.pdf` | The 13-slide presentation |
 | `Instamart_Discount_Study_Report.docx` | The full project report, including how I used AI |
 | `analysis.py` | Counts the themes, checks the match rate and makes the charts |
-| `data/review_themes.csv` | Stars and themes for each review, without the review text |
-| `data/survey_summary.csv` | Survey totals, with no individual answers |
+| `review_themes.csv` | Stars and themes for each review, without the review text |
+| `survey_summary.csv` | Survey totals, with no individual answers |
 
 ## Run it
 

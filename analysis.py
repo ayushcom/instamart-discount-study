@@ -33,8 +33,8 @@ def bar_chart(counts, title, path):
     plt.close(fig)
 
 
-reviews = pd.read_csv("data/review_themes.csv")
-survey = pd.read_csv("data/survey_summary.csv")
+reviews = pd.read_csv("review_themes.csv")
+survey = pd.read_csv("survey_summary.csv")
 
 # Reviews: how often did my theme and Claude's theme match?
 match = reviews["my_theme"] == reviews["claude_theme"]
@@ -50,5 +50,5 @@ assert (survey.groupby("question")["people"].sum() == 36).all()
 stopped = survey[survey["question"] == "If discounts stopped"].set_index("answer")["people"]
 print("If discounts stopped\n" + stopped.to_string())
 
-bar_chart(stopped, "If Instamart stopped discounts (36 users)", "charts/if_discounts_stopped.svg")
-bar_chart(themes, "What 199 reviews were mainly about", "charts/review_themes.svg")
+bar_chart(stopped, "If Instamart stopped discounts (36 users)", "if_discounts_stopped.svg")
+bar_chart(themes, "What 199 reviews were mainly about", "review_themes.svg")
