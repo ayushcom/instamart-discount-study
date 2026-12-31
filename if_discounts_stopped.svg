@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="648pt" height="316.8pt" viewBox="0 0 648 316.8" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 316.8
+L 648 316.8
+L 648 0
+L 0 0
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 185.374375 306
+L 637.2 306
+L 637.2 33.918125
+L 185.374375 33.918125
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 185.374375 293.632642
+L 221.841334 293.632642
+L 221.841334 252.408116
+L 185.374375 252.408116
+z
+" clip-path="url(#pa972fa019a)" style="fill: #a9b5ab"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 185.374375 242.101984
+L 240.074814 242.101984
+L 240.074814 200.877457
+L 185.374375 200.877457
+z
+" clip-path="url(#pa972fa019a)" style="fill: #a9b5ab"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 185.374375 190.571326
+L 276.541773 190.571326
+L 276.541773 149.346799
+L 185.374375 149.346799
+z
+" clip-path="url(#pa972fa019a)" style="fill: #a9b5ab"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 185.374375 139.040668
+L 276.541773 139.040668
+L 276.541773 97.816141
+L 185.374375 97.816141
+z
+" clip-path="url(#pa972fa019a)" style="fill: #a9b5ab"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 185.374375 87.510009
+L 568.277447 87.510009
+L 568.277447 46.285483
+L 185.374375 46.285483
+z
+" clip-path="url(#pa972fa019a)" style="fill: #f2b632"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="ytick_1">
+     <g id="text_1">
+      <text style="font-size: 10px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Avant Garde', sans-serif; text-anchor: end" x="178.374375" y="276.819598" transform="rotate(-0 178.374375 276.819598)">Stop using such apps</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="text_2">
+      <text style="font-size: 10px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Avant Garde', sans-serif; text-anchor: end" x="178.374375" y="225.288939" transform="rotate(-0 178.374375 225.288939)">Buy from local shops</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="text_3">
+      <text style="font-size: 10px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Avant Garde', sans-serif; text-anchor: end" x="178.374375" y="173.758281" transform="rotate(-0 178.374375 173.758281)">Order about the same</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="text_4">
+      <text style="font-size: 10px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Avant Garde', sans-serif; text-anchor: end" x="178.374375" y="122.227623" transform="rotate(-0 178.374375 122.227623)">Order less often</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="text_5">
+      <text style="font-size: 10px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Avant Garde', sans-serif; text-anchor: end" x="178.374375" y="70.696965" transform="rotate(-0 178.374375 70.696965)">Move most orders to another app</text>
+     </g>
+    </g>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 10px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Avant Garde', sans-serif; text-anchor: start; fill: #1d2b26" x="227.58488" y="275.618035" transform="rotate(-0 227.58488 275.618035)">2 (6%)</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 10px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Avant Garde', sans-serif; text-anchor: start; fill: #1d2b26" x="245.81836" y="224.087377" transform="rotate(-0 245.81836 224.087377)">3 (8%)</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 10px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Avant Garde', sans-serif; text-anchor: start; fill: #1d2b26" x="282.285319" y="172.556719" transform="rotate(-0 282.285319 172.556719)">5 (14%)</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 10px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Avant Garde', sans-serif; text-anchor: start; fill: #1d2b26" x="282.285319" y="121.026061" transform="rotate(-0 282.285319 121.026061)">5 (14%)</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 10px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Avant Garde', sans-serif; text-anchor: start; fill: #1d2b26" x="574.020993" y="69.495402" transform="rotate(-0 574.020993 69.495402)">21 (58%)</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Avant Garde', sans-serif; text-anchor: start; fill: #1d2b26" x="185.374375" y="19.918125" transform="rotate(-0 185.374375 19.918125)">If Instamart stopped discounts (36 users)</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pa972fa019a">
+   <rect x="185.374375" y="33.918125" width="451.825625" height="272.081875"/>
+  </clipPath>
+ </defs>
+</svg>

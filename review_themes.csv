@@ -1,0 +1,200 @@
+review_no,stars,my_theme,claude_theme,final_theme
+1,1,refund,refund,refund
+2,1,unclear,unclear,unclear
+3,1,other,other,other
+4,1,app issue,app issue,app issue
+5,1,refund,refund,refund
+6,1,delivery time,delivery time,delivery time
+7,1,product quality,product quality,product quality
+8,1,app issue,other,not available
+9,1,missing item,missing item,missing item
+10,1,refund,refund,refund
+11,1,product quality,product quality,product quality
+12,1,delivery time,delivery time,delivery time
+13,1,other,other,other
+14,1,app issue,app issue,app issue
+15,1,app issue,app issue,app issue
+16,1,other,refund,refund
+17,1,product quality,refund,refund
+18,1,app issue,app issue,app issue
+19,1,price,price,price
+20,1,refund,refund,refund
+21,1,price,price,price
+22,1,refund,refund,refund
+23,1,product quality,product quality,product quality
+24,1,other,other,other
+25,1,price,price,price
+26,1,app issue,other,not available
+27,1,app issue,missing item,missing item
+28,1,product quality,product quality,product quality
+29,1,missing item,missing item,missing item
+30,1,delivery time,delivery time,delivery time
+31,1,unclear,unclear,unclear
+32,1,product quality,product quality,product quality
+33,1,app issue,other,not available
+34,1,refund,missing item,missing item
+35,1,refund,refund,refund
+36,1,app issue,app issue,app issue
+37,1,app issue,other,not available
+38,1,other,other,other
+39,1,price,price,price
+40,2,price,price,price
+41,2,app issue,price,price
+42,2,app issue,app issue,app issue
+43,2,other,price,price
+44,2,app issue,app issue,app issue
+45,2,app issue,app issue,app issue
+46,2,product quality,product quality,product quality
+47,2,app issue,price,price
+48,2,other,other,other
+49,2,app issue,app issue,app issue
+50,2,price,price,price
+51,2,price,other,price
+52,2,other,missing item,missing item
+53,2,refund,refund,refund
+54,2,app issue,other,not available
+55,2,delivery time,delivery time,delivery time
+56,2,app issue,price,price
+57,2,delivery time,delivery time,delivery time
+58,2,delivery time,delivery time,delivery time
+59,2,refund,refund,refund
+60,2,price,price,price
+61,2,price,price,price
+62,2,price,price,price
+63,2,product quality,product quality,product quality
+64,2,refund,refund,refund
+65,2,other,missing item,missing item
+66,2,other,other,not available
+67,2,app issue,app issue,app issue
+68,2,app issue,app issue,app issue
+69,2,delivery time,delivery time,delivery time
+70,2,price,price,price
+71,2,price,price,price
+72,2,product quality,product quality,product quality
+73,2,price,price,price
+74,2,product quality,product quality,product quality
+75,2,price,price,price
+76,2,app issue,app issue,app issue
+77,2,other,other,other
+78,2,product quality,product quality,product quality
+79,2,price,price,price
+80,3,app issue,price,price
+81,3,app issue,other,not available
+82,3,app issue,app issue,app issue
+83,3,app issue,app issue,app issue
+84,3,other,other,other
+85,3,app issue,app issue,app issue
+86,3,price,price,price
+87,3,price,price,price
+88,3,other,price,price
+89,3,price,price,price
+90,3,app issue,price,price
+91,3,other,other,other
+92,3,unclear,other,other
+93,3,app issue,app issue,app issue
+94,3,product quality,product quality,product quality
+95,3,price,price,price
+96,3,other,other,other
+97,3,price,price,price
+98,3,delivery time,delivery time,delivery time
+99,3,app issue,app issue,app issue
+100,3,app issue,price,price
+101,3,app issue,app issue,app issue
+102,3,product quality,product quality,product quality
+103,3,price,price,price
+104,3,product quality,product quality,product quality
+105,3,delivery time,delivery time,delivery time
+106,3,unclear,price,price
+107,3,delivery time,delivery time,delivery time
+108,3,product quality,product quality,product quality
+109,3,price,price,price
+110,3,app issue,app issue,app issue
+111,3,price,price,price
+112,3,other,other,not available
+113,3,app issue,app issue,app issue
+114,3,delivery time,delivery time,delivery time
+115,3,price,price,price
+116,3,unclear,price,price
+117,3,price,price,price
+118,3,refund,refund,refund
+119,3,unclear,price,product quality
+120,4,delivery time,delivery time,delivery time
+121,4,price,price,price
+122,4,delivery time,delivery time,delivery time
+123,4,other,unclear,unclear
+124,4,price,other,other
+125,4,other,unclear,unclear
+126,4,delivery time,delivery time,delivery time
+127,4,price,other,other
+128,4,price,price,price
+129,4,app issue,app issue,app issue
+130,4,unclear,unclear,unclear
+131,4,unclear,app issue,app issue
+132,4,unclear,other,other
+133,4,app issue,other,other
+134,4,app issue,unclear,unclear
+135,4,price,price,price
+136,4,delivery time,delivery time,delivery time
+137,4,app issue,other,other
+138,4,product quality,product quality,product quality
+139,4,price,price,price
+140,4,price,price,price
+141,4,delivery time,delivery time,delivery time
+142,4,other,unclear,unclear
+143,4,other,other,other
+144,4,other,other,other
+145,4,product quality,product quality,product quality
+146,4,unclear,other,other
+147,4,unclear,price,price
+148,4,other,other,other
+149,4,product quality,product quality,product quality
+150,4,other,price,price
+151,4,other,unclear,unclear
+152,4,delivery time,delivery time,delivery time
+153,4,app issue,other,other
+154,4,app issue,price,price
+155,4,unclear,price,price
+156,4,price,price,price
+157,4,price,price,price
+158,4,missing item,missing item,missing item
+159,4,unclear,price,price
+160,5,unclear,delivery time,delivery time
+161,5,unclear,product quality,product quality
+162,5,other,price,price
+163,5,app issue,unclear,unclear
+164,5,other,unclear,unclear
+165,5,other,other,other
+166,5,delivery time,delivery time,delivery time
+167,5,other,unclear,unclear
+168,5,unclear,price,price
+169,5,delivery time,delivery time,delivery time
+170,5,other,other,other
+171,5,unclear,other,other
+172,5,other,other,other
+173,5,refund,other,other
+174,5,other,other,other
+175,5,unclear,other,other
+176,5,other,unclear,unclear
+177,5,price,price,price
+178,5,app issue,other,other
+179,5,unclear,delivery time,delivery time
+180,5,unclear,other,other
+181,5,other,other,other
+182,5,unclear,price,price
+183,5,delivery time,delivery time,delivery time
+184,5,other,other,other
+185,5,unclear,other,other
+186,5,price,price,price
+187,5,app issue,other,other
+188,5,delivery time,delivery time,delivery time
+189,5,unclear,delivery time,delivery time
+190,5,other,unclear,unclear
+191,5,price,price,price
+192,5,other,other,other
+193,5,other,other,other
+194,5,product quality,product quality,product quality
+195,5,price,price,price
+196,5,unclear,delivery time,delivery time
+197,5,unclear,delivery time,delivery time
+198,5,other,unclear,unclear
+199,5,unclear,other,other
